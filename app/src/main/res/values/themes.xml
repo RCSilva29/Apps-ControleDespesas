@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Tema usado na abertura -->
+    <style name="Theme.ControleDespesas_App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_lupadinheiro_app_controle_despesas</item>
+        <item name="windowSplashScreenBackground">#F2F2F2</item>
+        <item name="postSplashScreenTheme">@style/Theme.ControleDespesas_App</item>
+    </style>
+
+    <!-- Tema do app -->
+    <style name="Theme.ControleDespesas_App" parent="Theme.Material3.DayNight.NoActionBar"/>
+
+</resources>

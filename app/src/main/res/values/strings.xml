@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Controle Despesas</string>
+
+    <string-array name="income_subtypes">
+        <item>SALARIO MEU</item>
+        <item>SALARIO PATY</item>
+    </string-array>
+</resources>
